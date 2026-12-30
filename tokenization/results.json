@@ -1,0 +1,177 @@
+{
+  "treebanks": "r2.13",
+  "tokenizer": "bert-base-multilingual-cased",
+  "languages": {
+    "German": {
+      "occurrences": 50945,
+      "mean": 2.064069094121111,
+      "by_gender": {
+        "Fem": {
+          "count": 21188,
+          "mean": 2.1379082499528033
+        },
+        "Masc": {
+          "count": 18424,
+          "mean": 2.054168475900999
+        },
+        "Neut": {
+          "count": 11333,
+          "mean": 1.9421159445866054
+        }
+      },
+      "distinct": 17044,
+      "distinct_mean": 3.13453414691387,
+      "distinct_by_gender": {
+        "Fem": {
+          "subtokens": 3.197715053763441,
+          "length": 12.06747311827957,
+          "frequency": 2.4521505376344086
+        },
+        "Masc": {
+          "subtokens": 3.0530888030888033,
+          "length": 10.776383526383526,
+          "frequency": 2.291023166023166
+        },
+        "Neut": {
+          "subtokens": 3.145218417945691,
+          "length": 11.161747343565525,
+          "frequency": 2.039551357733176
+        }
+      },
+      "difference_from_masculine": {
+        "no control": {
+          "Fem": {
+            "effect": 0.1446262506746385,
+            "interval": [
+              0.10246579796959601,
+              0.1854228085473654
+            ]
+          },
+          "Neut": {
+            "effect": 0.09212961485688745,
+            "interval": [
+              0.03672546066813749,
+              0.14920050125867143
+            ]
+          }
+        },
+        "same length": {
+          "Fem": {
+            "effect": -0.11602234418047341,
+            "interval": [
+              -0.14993435554212547,
+              -0.08379547288535219
+            ]
+          },
+          "Neut": {
+            "effect": 0.01433134424347381,
+            "interval": [
+              -0.024485017560855603,
+              0.0579475687667466
+            ]
+          }
+        },
+        "same length and frequency": {
+          "Fem": {
+            "effect": -0.07789963405334416,
+            "interval": [
+              -0.11080822474467421,
+              -0.04778978760932418
+            ]
+          },
+          "Neut": {
+            "effect": -0.0017960234100763573,
+            "interval": [
+              -0.040899814413969664,
+              0.040080373322595314
+            ]
+          }
+        },
+        "same length and frequency, without -ung": {
+          "Fem": {
+            "effect": -0.06977163631927479,
+            "interval": [
+              -0.10352874275358788,
+              -0.0349691332160552
+            ]
+          },
+          "Neut": {
+            "effect": -0.0022649787875572494,
+            "interval": [
+              -0.04049151658327783,
+              0.03988333881802846
+            ]
+          }
+        }
+      },
+      "share of feminine nouns with -ung": 0.22016129032258064
+    },
+    "French": {
+      "occurrences": 14309,
+      "mean": 1.5338598085121253,
+      "by_gender": {
+        "Fem": {
+          "count": 6736,
+          "mean": 1.629750593824228
+        },
+        "Masc": {
+          "count": 7573,
+          "mean": 1.4485672784893702
+        }
+      },
+      "distinct": 2721,
+      "distinct_mean": 1.9797868430724,
+      "distinct_by_gender": {
+        "Fem": {
+          "subtokens": 2.035928143712575,
+          "length": 8.66317365269461,
+          "frequency": 4.93562874251497
+        },
+        "Masc": {
+          "subtokens": 1.9256317689530686,
+          "length": 7.3393501805054155,
+          "frequency": 5.059927797833935
+        }
+      },
+      "difference_from_masculine": {
+        "no control": {
+          "Fem": {
+            "effect": 0.11029637475950604,
+            "interval": [
+              0.0326804122612124,
+              0.19346554464975835
+            ]
+          }
+        },
+        "same length": {
+          "Fem": {
+            "effect": -0.16653149601604048,
+            "interval": [
+              -0.24018316819584395,
+              -0.09619588378833506
+            ]
+          }
+        },
+        "same length and frequency": {
+          "Fem": {
+            "effect": -0.13743790573535744,
+            "interval": [
+              -0.20844893489271246,
+              -0.06943903833855673
+            ]
+          }
+        },
+        "same length and frequency, without -tion": {
+          "Fem": {
+            "effect": -0.012537571037492628,
+            "interval": [
+              -0.08287199093890636,
+              0.05922982016803705
+            ]
+          }
+        }
+      },
+      "share of feminine nouns with -tion": 0.24176646706586827
+    }
+  }
+}

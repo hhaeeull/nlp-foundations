@@ -10,8 +10,8 @@ NLP의 기본 모델을 PyTorch로 구현하고, 결과를 어떤 지표로 봐�
 | [다국어 언어 모델](multilingual_lm) | 단어 형태가 다양한 언어일수록 서브워드가 유리할까? | 41개 언어에서 순위 상관 0.90. 한국어의 효과가 19.4%로 가장 큼 |
 | [동의어와 반의어](antonyms) | 임베딩은 반대말을 구분할까? | 구분하지 못함. AUC 0.49로 동전 던지기 수준 |
 | [감성 분석](sentiment) | 단어 벡터의 평균만으로 리뷰의 감성을 알 수 있을까? | 테스트 정확도 86.9%. 단순한 TF-IDF 기준 모델(88.8%)보다 낮음 |
-| [이름으로 언어 맞히기](name_language) | 철자만 보고 성씨의 언어를 알 수 있을까? | 문자 CNN으로 검증 정확도 약 80% |
-| [서브워드 분석](tokenization) | 다국어 BERT는 언어와 문법적 성에 따라 명사를 다르게 쪼갤까? | 명사당 평균 조각 수: 독일어 2.06개, 프랑스어 1.53개 |
+| [이름으로 언어 맞히기](name_language) | 철자만 보고 성씨의 언어를 알 수 있을까? | 문자 CNN의 정확도는 78.2%, 언어별 F1 평균은 42.5%. 문자 n-gram 로지스틱 회귀(84.4%, 53.8%)보다 낮음 |
+| [서브워드 분석](tokenization) | 다국어 BERT는 문법적 성에 따라 명사를 다르게 쪼갤까? | 여성 명사가 더 잘게 나뉘는 것은 단어가 길기 때문. 길이와 빈도를 맞추면 오히려 덜 나뉨 |
 
 ## 실행
 
@@ -22,10 +22,11 @@ python -m ner.train --variant all --seeds 0 1 2    # 데이터는 자동으로 �
 python -m semantic_search.evaluate
 python -m sentiment.train
 python -m antonyms.evaluate
+python -m name_language.train --seeds 0 1 2
+python -m tokenization.subtokens_by_gender
 python -m multilingual_lm.evaluate                 # KenLM 필요, 폴더의 README 참고
 ```
 
 ## 결과의 출처
 
-- **의미 검색, 개체명 인식, 다국어 언어 모델, 동의어와 반의어, 감성 분석:** 정리한 코드로 다시 측정한 결과입니다. 원본 수치는 각 폴더의 `results.json`에 있습니다.
-- **나머지 두 주제:** 2024년 노트북에 기록된 결과입니다. 정리한 코드로는 아직 다시 측정하지 않았습니다.
+모든 수치는 이 레포의 코드로 다시 측정했습니다. 원본 수치는 각 폴더의 `results.json`에 있습니다. 2024년 노트북과 결과나 해석이 달라진 부분은 각 폴더의 README에 적었습니다.
