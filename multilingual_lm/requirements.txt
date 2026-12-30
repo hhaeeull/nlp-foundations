@@ -1,0 +1,3 @@
+-r ../requirements.txt
+PyICU>=2.12
+sentencepiece>=0.2

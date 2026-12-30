@@ -1,0 +1,149 @@
+{
+  "models": {
+    "word2vec": {
+      "adjective": {
+        "pairs": 6408,
+        "skipped": 126,
+        "similarity": {
+          "synonym": 0.35485698187529,
+          "antonym": 0.3124738472136317,
+          "random": 0.11710016194660221
+        },
+        "auc_synonym_vs_antonym": 0.570058686436106,
+        "auc_antonym_vs_random": 0.8486914387689839,
+        "synonym_closer": 0.6330140014738393,
+        "words_with_both": 1357
+      },
+      "noun": {
+        "pairs": 3174,
+        "skipped": 164,
+        "similarity": {
+          "synonym": 0.3086511526524898,
+          "antonym": 0.39207233929359586,
+          "random": 0.0724987234979091
+        },
+        "auc_synonym_vs_antonym": 0.37646726797057456,
+        "auc_antonym_vs_random": 0.9443699712025816,
+        "synonym_closer": 0.43680709534368073,
+        "words_with_both": 451
+      },
+      "verb": {
+        "pairs": 2749,
+        "skipped": 56,
+        "similarity": {
+          "synonym": 0.2715376714212766,
+          "antonym": 0.28995563133142355,
+          "random": 0.13119210426724048
+        },
+        "auc_synonym_vs_antonym": 0.4601678555253623,
+        "auc_antonym_vs_random": 0.8066163714390066,
+        "synonym_closer": 0.5247706422018349,
+        "words_with_both": 545
+      },
+      "all": {
+        "pairs": 12331,
+        "skipped": 346,
+        "similarity": {
+          "synonym": 0.3222298178546996,
+          "antonym": 0.32746220590600533,
+          "random": 0.0864846687499897
+        },
+        "auc_synonym_vs_antonym": 0.49149548191546916,
+        "auc_antonym_vs_random": 0.9021466798098262,
+        "synonym_closer": 0.5682316805616499,
+        "words_with_both": 2279
+      }
+    },
+    "minilm": {
+      "adjective": {
+        "pairs": 6534,
+        "skipped": 0,
+        "similarity": {
+          "synonym": 0.400231531214152,
+          "antonym": 0.41321728181945816,
+          "random": 0.2528798460983419
+        },
+        "auc_synonym_vs_antonym": 0.474241978784917,
+        "auc_antonym_vs_random": 0.8317082185337008,
+        "synonym_closer": 0.4970717423133236,
+        "words_with_both": 1366
+      },
+      "noun": {
+        "pairs": 3338,
+        "skipped": 0,
+        "similarity": {
+          "synonym": 0.39804733680478005,
+          "antonym": 0.4651440820175476,
+          "random": 0.2234634541229218
+        },
+        "auc_synonym_vs_antonym": 0.37436361838926946,
+        "auc_antonym_vs_random": 0.9166095762527658,
+        "synonym_closer": 0.4349680170575693,
+        "words_with_both": 469
+      },
+      "verb": {
+        "pairs": 2805,
+        "skipped": 0,
+        "similarity": {
+          "synonym": 0.34157415211964876,
+          "antonym": 0.35592885814961933,
+          "random": 0.24493155384629858
+        },
+        "auc_synonym_vs_antonym": 0.4882949396282729,
+        "auc_antonym_vs_random": 0.7441116231438812,
+        "synonym_closer": 0.5591985428051002,
+        "words_with_both": 549
+      },
+      "all": {
+        "pairs": 12677,
+        "skipped": 0,
+        "similarity": {
+          "synonym": 0.38547065629755667,
+          "antonym": 0.41500883163696917,
+          "random": 0.23308959296262952
+        },
+        "auc_synonym_vs_antonym": 0.4448656693212075,
+        "auc_antonym_vs_random": 0.8592598824672462,
+        "synonym_closer": 0.49718736477715275,
+        "words_with_both": 2311
+      }
+    }
+  },
+  "sentences": [
+    {
+      "sentence": "The battery life is good.",
+      "same_meaning": "The battery life is great.",
+      "opposite": "The battery life is bad.",
+      "similarity_same": 0.9689019918441772,
+      "similarity_opposite": 0.8696326017379761
+    },
+    {
+      "sentence": "How do I increase the volume?",
+      "same_meaning": "How do I raise the volume?",
+      "opposite": "How do I decrease the volume?",
+      "similarity_same": 0.9087408185005188,
+      "similarity_opposite": 0.8149318695068359
+    },
+    {
+      "sentence": "The flight was cheap.",
+      "same_meaning": "The flight was inexpensive.",
+      "opposite": "The flight was expensive.",
+      "similarity_same": 0.942280113697052,
+      "similarity_opposite": 0.9300350546836853
+    },
+    {
+      "sentence": "Is this food safe for dogs?",
+      "same_meaning": "Is this food harmless for dogs?",
+      "opposite": "Is this food dangerous for dogs?",
+      "similarity_same": 0.915459156036377,
+      "similarity_opposite": 0.9509731531143188
+    },
+    {
+      "sentence": "The store accepts cards.",
+      "same_meaning": "The store takes cards.",
+      "opposite": "The store refuses cards.",
+      "similarity_same": 0.8750985860824585,
+      "similarity_opposite": 0.7013741135597229
+    }
+  ]
+}
