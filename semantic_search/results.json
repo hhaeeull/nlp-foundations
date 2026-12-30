@@ -1,0 +1,186 @@
+{
+  "k": 5,
+  "queries": 1000,
+  "results": [
+    {
+      "retriever": "tfidf",
+      "distractors": 10000,
+      "runs": [
+        {
+          "seed": 0,
+          "documents": 12066,
+          "hit": 0.977,
+          "map": 0.9047097222222222,
+          "map_index_order": 0.5167222222222222,
+          "seconds": 0.5
+        },
+        {
+          "seed": 1,
+          "documents": 12056,
+          "hit": 0.984,
+          "map": 0.9156686111111111,
+          "map_index_order": 0.5178969444444445,
+          "seconds": 0.5
+        },
+        {
+          "seed": 2,
+          "documents": 12068,
+          "hit": 0.979,
+          "map": 0.9046944444444445,
+          "map_index_order": 0.49439999999999995,
+          "seconds": 0.5
+        }
+      ]
+    },
+    {
+      "retriever": "bm25",
+      "distractors": 10000,
+      "runs": [
+        {
+          "seed": 0,
+          "documents": 12066,
+          "hit": 0.982,
+          "map": 0.9136038888888889,
+          "map_index_order": 0.5188552777777778,
+          "seconds": 0.5
+        },
+        {
+          "seed": 1,
+          "documents": 12056,
+          "hit": 0.985,
+          "map": 0.9270222222222222,
+          "map_index_order": 0.5188219444444444,
+          "seconds": 0.5
+        },
+        {
+          "seed": 2,
+          "documents": 12068,
+          "hit": 0.988,
+          "map": 0.9224483333333334,
+          "map_index_order": 0.5057638888888889,
+          "seconds": 0.5
+        }
+      ]
+    },
+    {
+      "retriever": "embedding",
+      "distractors": 10000,
+      "runs": [
+        {
+          "seed": 0,
+          "documents": 12066,
+          "hit": 0.994,
+          "map": 0.9677211111111111,
+          "map_index_order": 0.5355794444444445,
+          "seconds": 38.8
+        },
+        {
+          "seed": 1,
+          "documents": 12056,
+          "hit": 0.998,
+          "map": 0.97185,
+          "map_index_order": 0.5433525,
+          "seconds": 42.0
+        },
+        {
+          "seed": 2,
+          "documents": 12068,
+          "hit": 0.997,
+          "map": 0.9708925,
+          "map_index_order": 0.52913,
+          "seconds": 42.3
+        }
+      ]
+    },
+    {
+      "retriever": "tfidf",
+      "distractors": 100000,
+      "runs": [
+        {
+          "seed": 0,
+          "documents": 102066,
+          "hit": 0.926,
+          "map": 0.7838072222222222,
+          "map_index_order": 0.44279555555555555,
+          "seconds": 3.8
+        },
+        {
+          "seed": 1,
+          "documents": 102056,
+          "hit": 0.926,
+          "map": 0.7943008333333333,
+          "map_index_order": 0.44899916666666667,
+          "seconds": 3.7
+        },
+        {
+          "seed": 2,
+          "documents": 102068,
+          "hit": 0.924,
+          "map": 0.7856194444444444,
+          "map_index_order": 0.45044249999999997,
+          "seconds": 3.7
+        }
+      ]
+    },
+    {
+      "retriever": "bm25",
+      "distractors": 100000,
+      "runs": [
+        {
+          "seed": 0,
+          "documents": 102066,
+          "hit": 0.927,
+          "map": 0.7983724999999999,
+          "map_index_order": 0.45276138888888884,
+          "seconds": 3.7
+        },
+        {
+          "seed": 1,
+          "documents": 102056,
+          "hit": 0.943,
+          "map": 0.8151177777777777,
+          "map_index_order": 0.460365,
+          "seconds": 3.7
+        },
+        {
+          "seed": 2,
+          "documents": 102068,
+          "hit": 0.938,
+          "map": 0.8053841666666667,
+          "map_index_order": 0.4644961111111111,
+          "seconds": 3.7
+        }
+      ]
+    },
+    {
+      "retriever": "embedding",
+      "distractors": 100000,
+      "runs": [
+        {
+          "seed": 0,
+          "documents": 102066,
+          "hit": 0.984,
+          "map": 0.8968666666666667,
+          "map_index_order": 0.4990488888888889,
+          "seconds": 153.5
+        },
+        {
+          "seed": 1,
+          "documents": 102056,
+          "hit": 0.986,
+          "map": 0.9066497222222222,
+          "map_index_order": 0.5150527777777778,
+          "seconds": 146.6
+        },
+        {
+          "seed": 2,
+          "documents": 102068,
+          "hit": 0.986,
+          "map": 0.8928430555555555,
+          "map_index_order": 0.5026291666666667,
+          "seconds": 145.2
+        }
+      ]
+    }
+  ]
+}

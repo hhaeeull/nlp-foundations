@@ -1,4 +1,8 @@
 torch>=2.2
 pandas>=2.0
 transformers>=4.40
+scikit-learn>=1.4
+nltk>=3.8
+onnxruntime>=1.17
+tokenizers>=0.15
 pytest>=8.0
